@@ -1,0 +1,7 @@
+name = "hpckids4"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+[[d1_databases]]
+binding = "DB"
+database_name = "thp-kids-db"
+database_id = "06e834b7-6b79-4a7a-9ce1-a24a4afc3ed4"
